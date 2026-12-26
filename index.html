@@ -127,6 +127,7 @@ html,body{margin:0;height:100%}
 /* máy tính bảng dựng đứng: rộng mà thấp hơn điện thoại dựng đứng */
 .nam.sau figure>:last-child{margin-top:auto}.seg [data-set=kho]{padding:0 9px}.so{bottom:max(calc(10*var(--u)),68px)}
 .vien small{font-size:.62em}
+.nghi{position:absolute!important;inset:0;overflow:hidden;display:block!important;padding:0!important}.nghi img{width:100%;height:100%;object-fit:cover;object-position:50% var(--vt,50%);display:block;animation:tho-canh 14s ease-in-out infinite}.nghi[data-nghi=toi]{--vt:6%}.nghi[data-nghi=trua]{--vt:26%}.nghi[data-nghi=chieu]{--vt:22%}.nghi[data-nghi=sang]{--vt:42%}.nghi~.zz{left:calc(50% + 9*var(--u));bottom:calc(48*var(--u))}@keyframes tho-canh{50%{scale:1.035}}.man[data-man=ngu] .loi{pointer-events:none;text-shadow:0 2px 4px rgba(20,30,50,.75),0 0 18px rgba(20,30,50,.6);left:max(calc(5*var(--u)),calc(var(--tra) + 12px));top:calc(5*var(--u) + var(--tr))}
 .tiep{display:inline-flex;align-items:center;gap:8px;padding:0 calc(3*var(--u))!important;white-space:nowrap;pointer-events:auto;animation:moi 1.8s ease-in-out 1s infinite}.tiep svg{width:1.1em;height:1.1em}@keyframes moi{50%{scale:1.07}}
 @keyframes tich{0%{transform:scale(0) rotate(-30deg)}100%{transform:none}}@keyframes vao{from{opacity:0}}@keyframes tho{50%{transform:scale(var(--lat,1),1.016)}}@keyframes moi{0%,60%,100%{transform:none}12%{transform:scale(1.08,.92)}28%{transform:translateY(-14%) scale(.96,1.05)}44%{transform:scale(1.05,.96)}}
 @keyframes vaodan{0%{transform:translateX(-50%) translateY(-60vh) scale(.8);opacity:0}40%{opacity:1}100%{transform:translateX(-50%)}}
@@ -160,9 +161,9 @@ html,body{overflow:hidden;background:#7CCBF2;overscroll-behavior:none}
 (async () => {
   const o = document.getElementById('tai'), b = o.querySelector('b'), chu = o.querySelector('span');
   try {
-    const r = await fetch('man.js?v=78acddea6e'); if (!r.ok) throw 0;
+    const r = await fetch('man.js?v=68d42fa1db'); if (!r.ok) throw 0;
     const doc = r.body.getReader(), manh = []; let co = 0;
-    for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 21203519) + '%'; }
+    for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 22384661) + '%'; }
     const u = URL.createObjectURL(new Blob(manh, { type: 'text/javascript' }));
     await new Promise((ok, hong) => { const k = document.createElement('script'); k.src = u; k.onload = ok; k.onerror = hong; document.body.append(k); }); URL.revokeObjectURL(u);
     const app = document.getElementById('app'); window.__man = window.Man.start(app, app.dataset.man); o.style.opacity = 0; o.style.pointerEvents = 'none'; setTimeout(() => o.remove(), 400);
