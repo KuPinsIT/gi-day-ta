@@ -280,9 +280,9 @@ html,body{overflow:hidden;background:#7CCBF2;overscroll-behavior:none}
 (async () => {
   const o = document.getElementById('tai'), b = o.querySelector('b'), chu = o.querySelector('span');
   try {
-    const r = await fetch('man.js?v=27cc4783ec'); if (!r.ok) throw 0;
+    const r = await fetch('man.js?v=1c4dac84cd'); if (!r.ok) throw 0;
     const doc = r.body.getReader(), manh = []; let co = 0;
-    for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 54018360) + '%'; }
+    for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 54034328) + '%'; }
     const u = URL.createObjectURL(new Blob(manh, { type: 'text/javascript' }));
     await new Promise((ok, hong) => { const k = document.createElement('script'); k.src = u; k.onload = ok; k.onerror = hong; document.body.append(k); }); URL.revokeObjectURL(u);
     const app = document.getElementById('app'); window.__man = window.Man.start(app, app.dataset.man); o.style.opacity = 0; o.style.pointerEvents = 'none'; setTimeout(() => o.remove(), 400);
