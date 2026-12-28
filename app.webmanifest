@@ -1,7 +1,7 @@
 {
- "name": "Gì Đây Ta?",
- "short_name": "Gì Đây Ta?",
- "lang": "vi",
+ "name": "What’s This?",
+ "short_name": "What’s This?",
+ "lang": "en",
  "start_url": "./",
  "scope": "./",
  "display": "fullscreen",

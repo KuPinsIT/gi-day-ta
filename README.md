@@ -1,4 +1,4 @@
-# Gì Đây Ta?
+# What's This?
 
 Bản chơi thử trên web: https://kupinsit.github.io/gi-day-ta/
 
