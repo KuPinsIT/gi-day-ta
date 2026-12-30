@@ -274,31 +274,72 @@ html,body{margin:0;height:100%}
 .nut-to button[data-tro=denpin]{background:linear-gradient(#B9A2F7,#8566DD);box-shadow:0 calc(.900*var(--u)) 0 #5F45AE,0 calc(1.600*var(--u)) calc(2.200*var(--u)) rgba(20,40,20,.28)}.nut-to button[data-tro=ghep]{background:linear-gradient(#7FE0D0,#25AE9E);box-shadow:0 calc(.900*var(--u)) 0 #17796E,0 calc(1.600*var(--u)) calc(2.200*var(--u)) rgba(20,40,20,.28)}.nut-to button[data-chua]::after{content:"";position:absolute;inset:calc(-1.250*var(--u));border:calc(.800*var(--u)) solid #FFC81E;border-radius:calc(4.200*var(--u));box-shadow:0 0 0 calc(.350*var(--u)) #FFFDF6,0 0 calc(2.600*var(--u)) var(--u) rgba(255,214,70,.95);pointer-events:none;animation:moi-co 1.5s ease-in-out infinite}@keyframes moi-co{50%{opacity:.5}}.nut-to .nut-ghep{display:flex;align-items:center;gap:calc(.300*var(--u))}.nut-ghep i{display:grid;place-items:center;width:calc(4.300*var(--u));height:calc(5.300*var(--u));border-radius:calc(1.100*var(--u));background:#FFE3A6;color:#4A2600;font-style:normal;font-weight:800;font-size:calc(3.800*var(--u));line-height:1;box-shadow:0 calc(.400*var(--u)) 0 rgba(60,25,0,.4);rotate:7deg}.nut-ghep i:first-child{background:#CFE8FF;color:#0E2F52;rotate:-8deg}.nut-ghep i:nth-child(2){translate:0 calc(-.900*var(--u));rotate:2deg}#app:not([data-rong=true]) .nut-to[data-n="6"]{gap:calc(1.400*var(--u))}#app:not([data-rong=true]) .nut-to[data-n="6"] button{width:calc(14.800*var(--u))}
 /* Vườn của bé */
 .man[data-man=vuon]{touch-action:none}.dat-vuon{position:absolute;inset:0}.khung-ke{position:absolute;pointer-events:none;top:calc(12.500*var(--u) + var(--tr));left:50%;translate:-50% 0;width:84%;bottom:calc(16.8*var(--u) + var(--du)*.6);container-type:size}.khung-ke:has([data-held]){z-index:170}.lat-ke{position:absolute!important;pointer-events:auto;top:50%;translate:0 -50%;left:calc(50% - min(50cqw,59cqh) - 11*var(--u))}.lat-ke:last-child{left:calc(50% + min(50cqw,59cqh) + 2*var(--u))}.lat-ke[disabled]{opacity:.3}.chon-khu{display:flex;align-items:center;gap:calc(.7*var(--u));margin:0 auto}#app .khu{position:relative;display:flex;align-items:center;justify-content:center;gap:calc(.8*var(--u));width:max(44px,calc(6.800*var(--u)));height:max(44px,calc(6.800*var(--u)));padding:calc(.7*var(--u));border:0;border-radius:99px;background:rgba(255,253,246,.92);box-shadow:0 calc(.5*var(--u)) 0 #C9B98A}#app .khu img{width:100%;height:100%;min-width:0;object-fit:contain;pointer-events:none}#app .khu[aria-pressed=true]{width:auto;background:#FFE27A;padding-right:calc(2*var(--u))}#app .khu[aria-pressed=true] img{width:auto;max-width:calc(7*var(--u))}#app .khu b{white-space:nowrap;color:#1E4D2B;font-size:max(16px,calc(2.600*var(--u)))}#app .khu[data-cho]::after{content:'';position:absolute;right:0;top:0;width:max(12px,calc(2*var(--u)));height:max(12px,calc(2*var(--u)));border-radius:50%;background:#F2476A;border:2px solid #FFFDF6}.ke-hoa{position:absolute;left:50%;translate:-50% 0;bottom:0;width:100%;width:min(100cqw,118cqh);aspect-ratio:520/440}.ke-hoa>img{width:100%;height:100%;filter:drop-shadow(0 calc(.8*var(--u)) calc(.8*var(--u)) rgba(10,40,5,.35))}.den-ke{position:absolute;width:5%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,244,190,.95) 0 14%,rgba(255,206,92,.55) 32%,rgba(255,190,70,0) 70%);animation:den-ke 2.4s ease-in-out calc(var(--i)*-.48s) infinite}.ke-hoa[data-day] .den-ke{animation-duration:.7s;scale:1.5}@keyframes den-ke{0%,100%{opacity:.25}50%{opacity:1}}.ngan-sang{position:absolute;width:14.2%;height:17%;transform:translate(-50%,-100%);border-radius:calc(1.500*var(--u));background:rgba(255,226,120,.6);box-shadow:0 0 calc(2*var(--u)) rgba(255,214,90,.9);opacity:0}.ngan-sang[data-bat]{opacity:1}.o-ke{position:absolute;pointer-events:auto;width:14.4%;height:17.4%;padding:0;transform:translate(-50%,-100%);display:flex;align-items:flex-end;justify-content:center}.o-ke img{width:96%;height:96%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;pointer-events:none;filter:drop-shadow(0 calc(.3*var(--u)) calc(.35*var(--u)) rgba(60,30,5,.45))}.o-ke.nhay{animation:none}.o-ke.nhay img{animation:nhay .62s cubic-bezier(.3,.7,.4,1)}.o-ke[data-held]{z-index:9}.o-ke[data-held] img{scale:1.25}.o-vuon{position:absolute;height:calc(var(--h)*var(--k)*1.150*var(--u));transform:translate(-50%,-100%);transform-origin:50% 100%}#app:not([data-rong=true]) .o-vuon{height:calc(var(--h)*var(--k)*.92*var(--u))}.o-vuon img{height:100%;width:auto;max-width:none;filter:drop-shadow(0 calc(.500*var(--u)) calc(.500*var(--u)) rgba(10,40,5,.4))}.o-vuon.nhay{animation:none}.o-vuon.nhay img{animation:nhay .62s cubic-bezier(.3,.7,.4,1)}.o-vuon[data-held]{z-index:170!important}.o-vuon[data-held] img{scale:1.08}.khay-vuon{position:absolute;z-index:115;left:max(calc(3*var(--u)),var(--tra));right:max(calc(3*var(--u)),var(--pha));bottom:calc(1.500*var(--u) + var(--du)*.6);height:calc(13.500*var(--u));display:flex;align-items:center;gap:calc(1*var(--u));padding:0 calc(1.500*var(--u));border-radius:calc(3*var(--u));background:rgba(255,253,246,.94);box-shadow:0 calc(.900*var(--u)) 0 #C9B98A}.khay-vuon:has(.lat-khay){justify-content:space-between}.lat-khay[disabled]{opacity:.3}.o-khay{flex:0 0 calc(11.500*var(--u));height:calc(11.500*var(--u));transition:translate .3s}.o-khay img{width:100%;height:100%;object-fit:contain;pointer-events:none}.o-khay[data-held]{transition:none;z-index:5;position:relative}
+/* Mở bằng trình duyệt điện thoại mà còn thanh địa chỉ thì màn chỉ cao 320 tới 350px: thẻ rộng ra cho tên khỏi tràn, tên nơi chơi nhích lên khỏi con vật. App cài trên máy thì màn thấp nhất đã dò là 360px, vẫn như cũ. */
+@media (max-height:350px){[data-rong=true] .vung.tam{grid-template-columns:repeat(4,max(calc(29*var(--u)),min(142px,23vw)))}.chon[data-chu3=true] button{width:calc(28*var(--u))}.man[data-man=trai] .dau h2{margin-bottom:12px}}
 @media (prefers-reduced-motion:reduce){.nut-to button[data-chua]::after,.nut-to .tranh2,.tay-chi,.mua-roi,.cu-la,.o-ghep{animation:none!important}}
 
 html,body{overflow:hidden;background:#7CCBF2;overscroll-behavior:none}
 #app{position:fixed;inset:0;height:auto;min-height:0}
 
-#tai{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#7CCBF2;color:#1E4D2B;font:800 20px/1.3 'Baloo 2',ui-rounded,system-ui,sans-serif;text-align:center;transition:opacity .35s}
-#tai img{width:min(34vmin,168px);border-radius:22%;box-shadow:0 10px 24px rgba(10,60,90,.3)}
+#tai{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:0 20px;background:#7CCBF2;color:#1E4D2B;font:800 20px/1.3 'Baloo 2',ui-rounded,system-ui,sans-serif;text-align:center;-webkit-user-select:none;user-select:none;transition:opacity .35s}
+#tai img{width:min(34vmin,220px);border-radius:22%;box-shadow:0 10px 24px rgba(10,60,90,.3)}
+#tai div{display:grid;place-items:center;align-content:center;gap:12px;min-height:max(70px,calc(10vmin + 6px))} /* thanh tải và nút Chơi nằm cùng một chỗ, đổi qua nhau thì hình không nhảy */
 #tai i{display:block;width:min(62vw,280px);height:16px;border-radius:99px;background:rgba(255,255,255,.55);overflow:hidden}
 #tai i b{display:block;height:100%;width:4%;border-radius:99px;background:#FF9A2E;transition:width .2s}
-#tai button{border:0;border-radius:16px;padding:12px 26px;background:#FF9A2E;color:#3B2000;font:inherit}
+#tai button{display:flex;align-items:center;gap:10px;min-height:max(64px,10vmin);margin-bottom:6px;border:0;border-radius:22px;padding:0 34px 0 26px;background:#FF9A2E;color:#3B2000;font:inherit;font-size:max(22px,3.4vmin);box-shadow:0 6px 0 #C96A0B;touch-action:manipulation;-webkit-tap-highlight-color:transparent;animation:tai-no .3s cubic-bezier(.3,1.5,.5,1)}
+#tai button svg{width:28px;height:28px}
+#tai button:active{transform:translateY(4px);box-shadow:0 2px 0 #C96A0B}
+#tai p{margin:0;padding:12px 22px;border-radius:16px;background:#FFFDF6;font-size:max(18px,2.7vmin);font-weight:700;line-height:1.35}
+#tai p b{font-weight:800;white-space:nowrap} /* tên nút trong máy, đừng để đứt đôi */
+#tai p svg{width:22px;height:22px;margin:0 4px 0 2px;vertical-align:-3px}
+@keyframes tai-no{from{transform:scale(.6)}}
+/* Cầm dọc: màn mời xoay ngang có sẵn trong app, chữ thì theo tiếng của máy. Bốn giây sau vẫn dọc thì chắc máy đang khóa xoay. */
+#app[data-xoay=true]::after{content:var(--xoay,attr(data-loi))}
+#khoa{display:none;position:fixed;z-index:1;left:6%;right:6%;top:calc(54% + 92px);text-align:center;white-space:pre-line;font:700 20px/1.35 'Baloo 2',ui-rounded,system-ui,sans-serif;color:#143B20;pointer-events:none}
+#app[data-xoay=true]~#khoa{display:block;animation:khoa-hien .4s 4s both}
+@keyframes khoa-hien{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){#tai button{animation:none}}
 </style>
 </head>
 <body><div id="app" data-luu="true" data-man="mo" data-ban="1" data-ten="" data-vat="vat.js?v=c776551de4"></div>
-<div id="tai" role="status"><img src="hinh-192.png" alt=""><i><b></b></i><span>Loading…</span></div>
+<div id="tai"><img src="hinh-192.png" alt=""><div role="status"><i><b></b></i><span></span></div></div>
 <script>
+const cachMo = ({ ua = '', diem = 0, ngonTay = false, coFull = false, manChinh = false } = {}) => {
+  if (manChinh) return { nut: false, full: false, moi: '' };
+  if (/iP(hone|ad|od)/.test(ua) || (/Macintosh/.test(ua) && diem > 1)) // iPad tự xưng là máy Mac, nhưng máy Mac thật không có màn cảm ứng
+    return { nut: true, full: false, moi: /Safari\//.test(ua) && !/GSA\/|FBA[NV]|Instagram|Zalo/.test(ua) ? 'manchinh' : 'safari' };
+  return { nut: true, full: ngonTay && coFull, moi: ngonTay && !coFull ? 'chrome' : '' };
+}, beRong = ({ w = 0, h = 0, man = 0, dang = 0 } = {}) => {
+  if (!(w > h && h > 0 && man > 0) || (man * h) / w >= 320) return 0;
+  const rong = Math.round((360 * w) / h); return Math.abs(rong - dang) < 8 ? dang : rong; // lệch vài px vì làm tròn thì giữ số cũ, không thì trang cứ nhảy qua nhảy lại
+};
 (async () => {
-  const o = document.getElementById('tai'), b = o.querySelector('b'), chu = o.querySelector('span');
+  const LOI = /^vi/i.test(navigator.language) ? { tai: 'Đang tải…', choi: 'Chơi thôi!', cham: 'Mạng yếu quá, chưa mở được app.', lai: 'Thử lại', xoay: 'Xoay ngang máy\\a để chơi nhé!', khoa: 'Màn hình không xoay?\nTắt khóa xoay màn hình nhé.',
+    manchinh: 'Muốn chơi toàn màn hình?<br>Chạm <b>CHIASEChia sẻ</b>, rồi <b>Thêm vào Màn hình chính</b>.', safari: 'Muốn chơi toàn màn hình?<br>Mở trang này bằng <b>Safari</b>.', chrome: 'Muốn chơi toàn màn hình?<br>Mở trang này bằng <b>Chrome</b>.' }
+    : { tai: 'Loading…', choi: 'Play', cham: 'The connection is too slow to open the app.', lai: 'Try again', xoay: 'Turn your phone\\a sideways to play!', khoa: 'Nothing happens?\nTurn off the rotation lock.',
+    manchinh: 'Want full screen?<br>Tap <b>CHIASEShare</b>, then <b>Add to Home Screen</b>.', safari: 'Want full screen?<br>Open this page in <b>Safari</b>.', chrome: 'Want full screen?<br>Open this page in <b>Chrome</b>.' };
+  const CHIASE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.500M7.500 7.500 12 3l4.500 4.500M8 10.500H5.500v10h13v-10H16"/></svg>', NUT = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.500 4.200c0-1.200 1.300-1.900 2.300-1.300l11 7.300c1 .6 1 2.100 0 2.700l-11 7.300c-1 .6-2.300-.1-2.300-1.300z"/></svg>';
+  const app = document.getElementById('app'), o = document.getElementById('tai'), cho = o.querySelector('div'), b = o.querySelector('b'), la = (k) => matchMedia(k).matches;
+  const cach = cachMo({ ua: navigator.userAgent, diem: navigator.maxTouchPoints, ngonTay: la('(pointer:coarse)'), coFull: !!document.fullscreenEnabled, manChinh: navigator.standalone === true || la('(display-mode:standalone)') || la('(display-mode:fullscreen)') });
+  o.querySelector('span').textContent = LOI.tai; app.style.setProperty('--xoay', '"' + LOI.xoay + '"');
+  if (cach.moi) o.insertAdjacentHTML('beforeend', '<p>' + LOI[cach.moi].replace('CHIASE', CHIASE) + '</p>'); // có từ lúc đang tải, để ba mẹ có thời giờ đọc
+
+  /* chỗ cho app thấp quá thì thu nhỏ cả trang */
+  const khung = document.querySelector('meta[name=viewport]'), goc = khung.content; let dang = 0;
+  const vua = () => { const moi = beRong({ w: innerWidth, h: innerHeight, man: Math.max(screen.width, screen.height), dang }); if (moi !== dang) { dang = moi; khung.content = moi ? 'width=' + moi + ',user-scalable=no,viewport-fit=cover' : goc; } }; addEventListener('resize', vua); vua();
+
+  /* Thoát toàn màn hình rồi (bé vuốt trúng mép, ba mẹ nghe điện thoại) thì lần chạm sau tự trở lại. Máy không cho thì thôi, app vẫn chạy. */
+  const full = async () => { if (!document.fullscreenElement) try { await document.documentElement.requestFullscreen({ navigationUI: 'hide' }); await screen.orientation.lock('landscape'); } catch {} };
+  const nut = (chu, lam) => { cho.innerHTML = '<button type="button"></button>'; const n = cho.firstChild; n.innerHTML = chu; n.onclick = lam; return n; }, dong = () => { app.insertAdjacentHTML('afterend', '<div id="khoa">' + LOI.khoa + '</div>'); /* giờ mới gắn, để bốn giây tính từ lúc chạm Chơi */ o.style.opacity = 0; o.style.pointerEvents = 'none'; setTimeout(() => o.remove(), 400); };
   try {
     const r = await fetch('man.js?v=1025182233'); if (!r.ok) throw 0;
     const doc = r.body.getReader(), manh = []; let co = 0;
     for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 48428808) + '%'; }
     const u = URL.createObjectURL(new Blob(manh, { type: 'text/javascript' }));
     await new Promise((ok, hong) => { const k = document.createElement('script'); k.src = u; k.onload = ok; k.onerror = hong; document.body.append(k); }); URL.revokeObjectURL(u);
-    const app = document.getElementById('app'); window.__man = window.Man.start(app, app.dataset.man); o.style.opacity = 0; o.style.pointerEvents = 'none'; setTimeout(() => o.remove(), 400);
-  } catch { chu.textContent = 'The connection is too slow to open the app.'; if (!o.querySelector('button')) { const n = document.createElement('button'); n.textContent = 'Try again'; n.onclick = () => location.reload(); o.append(n); } }
+    window.__man = window.Man.start(app, app.dataset.man); if (!cach.nut) return dong();
+    nut(NUT + LOI.choi, () => { if (cach.full) full(); app.dispatchEvent(new PointerEvent('pointerup', { bubbles: true })); /* lần chạm này cũng là lần chạm đầu của app: mở loa, đọc tên app */ if (cach.full) addEventListener('pointerup', full, true); /* sau dòng trên, không thì xin hai lần */ dong(); });
+  } catch { nut(LOI.lai, () => location.reload()).insertAdjacentHTML('beforebegin', '<span>' + LOI.cham + '</span>'); }
 })();
 </script>
 </body>
