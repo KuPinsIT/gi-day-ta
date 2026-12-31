@@ -364,9 +364,9 @@ const cachMo = ({ ua = '', diem = 0, ngonTay = false, coFull = false, manChinh =
   const full = async () => { if (!document.fullscreenElement) try { await document.documentElement.requestFullscreen({ navigationUI: 'hide' }); await screen.orientation.lock('landscape'); } catch {} };
   const nut = (chu, lam) => { cho.innerHTML = '<button type="button"></button>'; const n = cho.firstChild; n.innerHTML = chu; n.onclick = lam; return n; }, dong = () => { app.insertAdjacentHTML('afterend', '<div id="khoa">' + LOI.khoa + '</div>'); /* giờ mới gắn, để bốn giây tính từ lúc chạm Chơi */ o.style.opacity = 0; o.style.pointerEvents = 'none'; setTimeout(() => o.remove(), 400); };
   try {
-    const r = await fetch('man.js?v=280ba6c2b6'); if (!r.ok) throw 0;
+    const r = await fetch('man.js?v=0e0f4a8aa6'); if (!r.ok) throw 0;
     const doc = r.body.getReader(), manh = []; let co = 0;
-    for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 59551852) + '%'; }
+    for (;;) { const { done, value } = await doc.read(); if (done) break; manh.push(value); co += value.length; b.style.width = Math.min(100, 4 + 96 * co / 60158258) + '%'; }
     const u = URL.createObjectURL(new Blob(manh, { type: 'text/javascript' }));
     await new Promise((ok, hong) => { const k = document.createElement('script'); k.src = u; k.onload = ok; k.onerror = hong; document.body.append(k); }); URL.revokeObjectURL(u);
     window.__man = window.Man.start(app, app.dataset.man); if (!cach.nut) return dong();
